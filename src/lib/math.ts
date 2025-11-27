@@ -15,5 +15,5 @@ export function dividir(a: number, b: number) {
 }
 
 export function porcentaje(base: number, pct: number) {
-  return base * (pct / 100)
-} 
+  return (base * pct) / 100;
+}

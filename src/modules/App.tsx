@@ -1,9 +1,4 @@
-import HotelCase from "./HotelCase"
+import React from "react";
+import { Home } from "@/Home";
+export function App() { return <Home /> }
 
-export function App() {
-  return (
-    <main style={{ padding: 16, display: "grid", gap: 16 }}>
-      <div className="card"><HotelCase /></div>
-    </main>
-  )
-}
